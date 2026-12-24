@@ -7,9 +7,14 @@
    - Same-origin assets: stale-while-revalidate
    ========================================== */
 
-const CACHE_NAME = "diluteit-v4-hostcell-20261223";
+const CACHE_NAME = "diluteit-v4-hostcell-20261223-logos-v1";
 
 const APP_SHELL = [
+  "./assets/brand/diluteit-favicon-32.png",
+
+  "./assets/brand/diluteit-mark.svg",
+  "./assets/brand/diluteit-icon-180.png",
+
   "./assets/brand/hostcell.css",
   "./assets/brand/hostcell.js",
   "./assets/brand/signature.css",

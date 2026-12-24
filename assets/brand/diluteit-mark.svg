@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <title>DiluteIt</title>
+  <desc>Una D abierta y tres niveles decrecientes de concentración.</desc>
+  <g stroke="#1a73e8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 110V18H54C124 18 124 110 54 110H42" stroke-width="9"/>
+    <path d="M44 44h36 M44 64h26 M44 84h16" stroke-width="5.5"/>
+  </g>
+</svg>
