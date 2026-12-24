@@ -23,7 +23,7 @@ const I18N = {
     noteCompat: "C1 y C2 deben estar en bases compatibles (molar con molar, % con %, etc.)",
     noteC1: "Base molar / mass/vol / % (no convierte química).",
     noteV: "V1 y V2 se convierten internamente a litros.",
-    noteC2: "La ecuación conserva soluto; no cambia la base.",
+    noteC2: "La ecuación conserva soluto. No cambia la base.",
     noteV2: "Tip: usa unidades \"cómodas\" (mL, μL) y ajusta después.",
 
     btnCalc: "Resolver incógnita",
@@ -92,7 +92,7 @@ const I18N = {
     noteCompat: "C1 and C2 must use compatible concentration bases (molar with molar, % with %, etc.)",
     noteC1: "Molar / mass/vol / % (no chemistry conversion).",
     noteV: "V1 and V2 are internally converted to liters.",
-    noteC2: "The equation conserves solute; it does not change basis.",
+    noteC2: "The equation conserves solute. It does not change basis.",
     noteV2: "Tip: use convenient units (mL, μL) and adjust afterwards.",
 
     btnCalc: "Solve unknown",
